@@ -1,0 +1,187 @@
+/* Aturan cetak A4 potret (Tahap 5) */
+
+@page {
+  size: A4 portrait;
+  margin: 15mm;
+}
+
+@media print {
+  /* Sembunyikan navigasi, tombol, pemilih metode, dan footer web */
+  .site-header,
+  .site-footer,
+  .main-nav,
+  .method-picker,
+  .bulletin-toolbar,
+  .no-print {
+    display: none !important;
+  }
+
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 9.5pt;
+    line-height: 1.35;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+  }
+
+  .card,
+  .bulletin-sheet {
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  /* Tata letak ringkas agar satu edisi maksimal 2 halaman A4 */
+  .bulletin-kop {
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 2px solid #000000;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .kop-top {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 0.75rem;
+  }
+
+  .bulletin-kop h2 {
+    font-size: 13pt;
+  }
+
+  .kop-kicker,
+  .kop-loc {
+    font-size: 8.5pt;
+  }
+
+  .kop-disclaimer {
+    max-width: 62mm;
+    font-size: 8pt;
+    padding: 0.3rem 0.45rem;
+    border: 1px solid #92400e;
+  }
+
+  .bulletin-block {
+    margin-bottom: 0.65rem;
+  }
+
+  .bulletin-block h3 {
+    font-size: 10.5pt;
+    margin-bottom: 0.35rem;
+    padding-bottom: 0.15rem;
+  }
+
+  .status-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.45rem !important;
+  }
+
+  .status-card {
+    padding: 0.45rem 0.55rem;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .status-action,
+  .status-basis {
+    font-size: 8.5pt;
+  }
+
+  .summary-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 0.35rem !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sum-item {
+    padding: 0.32rem 0.45rem;
+    font-size: 8pt;
+  }
+
+  .sum-item strong {
+    font-size: 9pt;
+  }
+
+  /* Cegah grafik dan tabel terpotong */
+  .avoid-break,
+  .status-block,
+  .table-scroll,
+  .data-table,
+  .data-table tr,
+  .chart-wrap,
+  .bulletin-foot {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .table-scroll {
+    overflow: visible !important;
+  }
+
+  .data-table {
+    font-size: 8.3pt;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 0.24rem 0.4rem;
+  }
+
+  /* Ukuran grafik tetap untuk cetak A4 */
+  .chart-wrap,
+  .chart-bulletin,
+  .chart-tall,
+  .chart-eval {
+    width: 100% !important;
+    height: 185px !important;
+    margin: 0.25rem 0 !important;
+  }
+
+  .print-chart-snapshot {
+    display: block !important;
+    width: 100% !important;
+    height: 185px !important;
+    object-fit: contain !important;
+  }
+
+  /* Badge kelas selalu jelas di warna maupun hitam-putih */
+  .risk-badge {
+    border: 1.5px solid #1f2933 !important;
+    font-size: 8pt;
+    padding: 0.08rem 0.45rem;
+  }
+
+  .bulletin-foot {
+    margin-top: 0.5rem;
+    padding-top: 0.4rem;
+    font-size: 8pt;
+    border-top: 1px solid #000000;
+  }
+}

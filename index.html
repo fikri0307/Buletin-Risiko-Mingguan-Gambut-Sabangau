@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buletin Risiko Mingguan Gambut Sabangau</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Buletin Risiko Mingguan Gambut Sabangau</h1>
+        <p class="subtitle">Pemantauan Risiko Kebakaran Lahan Gambut · Sabangau, Kalimantan Tengah</p>
+      </div>
+
+      <div class="header-controls">
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#/beranda" data-route="beranda">Beranda</a>
+          <a href="#/edisi/1" data-route="edisi">Buletin</a>
+          <a href="#/metode" data-route="metode">Lampiran Metode</a>
+          <a href="#/metodologi" data-route="metodologi">Metodologi</a>
+        </nav>
+
+        <label class="method-picker">
+          <span>Metode imputasi:</span>
+          <select id="imputationMethodSelect" aria-label="Pemilih metode imputasi">
+            <option value="auto" selected>Otomatis (terbaik)</option>
+            <option value="linear">Linier</option>
+            <option value="movingAverage">Rata-rata bergerak</option>
+            <option value="spline">Spline</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <section class="card">
+      <p>Memuat data sensor Sabangau...</p>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container">
+      <p class="disclaimer"><strong>Pernyataan:</strong> Aplikasi ini bukan alat peringatan resmi.</p>
+    </div>
+  </footer>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
