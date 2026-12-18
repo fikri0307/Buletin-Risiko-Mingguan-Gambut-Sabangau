@@ -27,12 +27,21 @@ Kemudian buka `http://localhost:8000` di peramban.
 
 ## Tangkapan Layar
 
-*(Bagian ini disiapkan untuk tangkapan layar oleh pemilik repositori setelah verifikasi lokal/Vercel.)*
+1. **Beranda (ringkasan 192 hari, grafik tren, dan 28 edisi)**
 
-1. **Beranda (ringkasan 192 hari, grafik tren, dan 28 edisi):** *(letakkan berkas gambar di sini)*
-2. **Buletin Mingguan (contoh Edisi 17 atau Edisi 28 Parsial):** *(letakkan berkas gambar di sini)*
-3. **Pratinjau Cetak / PDF A4 (maksimal 2 halaman):** *(letakkan berkas gambar di sini)*
-4. **Lampiran Metode & Grafik Evaluasi RMSE:** *(letakkan berkas gambar di sini)*
+   ![Tampilan Beranda](screenshots/beranda.png)
+
+2. **Buletin Mingguan (contoh Edisi 17 dengan penanda titik imputasi)**
+
+   ![Tampilan Buletin Edisi 17](screenshots/buletin.png)
+
+3. **Pratinjau Cetak / PDF A4 (maksimal 2 halaman)**
+
+   ![Tampilan Pratinjau Cetak A4](screenshots/cetak-pdf.png)
+
+4. **Lampiran Metode & Grafik Evaluasi RMSE**
+
+   ![Tampilan Lampiran Metode](screenshots/lampiran-metode.png)
 
 ---
 
